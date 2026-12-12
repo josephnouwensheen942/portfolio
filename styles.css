@@ -225,3 +225,146 @@ section {
         letter-spacing: 1px;
     }
 }
+
+
+
+/* ABOUT SECTION */
+
+#about {
+    background: #080808;
+    padding: 120px 8%;
+    min-height: auto;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    margin-bottom: 65px;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.section-heading h2 span {
+    color: #777;
+}
+
+/* ABOUT CONTENT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.about-text p {
+    font-size: 15px;
+    color: #aaa;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+.about-text strong {
+    color: white;
+    font-weight: 600;
+}
+
+/* PROJECT HYPERLINKS */
+
+.project-link {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #777;
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    color: #aaa;
+    border-bottom-color: white;
+}
+
+/* CLOSING LINE */
+
+.about-text .about-closing {
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 35px;
+}
+
+/* HIGHLIGHT CARDS */
+
+.about-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.highlight-card {
+    background: #111;
+    border: 1px solid #222;
+    padding: 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.highlight-card:hover {
+    border-color: #666;
+    transform: translateY(-4px);
+}
+
+.highlight-number {
+    font-size: 12px;
+    color: #666;
+    letter-spacing: 2px;
+}
+
+.highlight-card h3 {
+    font-size: 19px;
+    margin: 12px 0 5px;
+}
+
+.highlight-card p {
+    font-size: 13px;
+    color: #888;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    #about {
+        padding: 80px 7%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-text p {
+        font-size: 14px;
+    }
+
+}
