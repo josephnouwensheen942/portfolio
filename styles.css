@@ -9,6 +9,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 80px;
 }
 
 .project-card {
@@ -735,5 +736,35 @@ section {
 
     .contact-us h2 {
         font-size: 34px;
+    }
+}
+
+
+/* NAVIGATION HOVER EFFECT */
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #aaa;
+}
+
+/* IMAGE RESPONSIVENESS */
+
+img {
+    max-width: 100%;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 }
