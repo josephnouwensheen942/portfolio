@@ -809,3 +809,34 @@ img {
         transition: none;
     }
 }
+
+
+
+/* DESKTOP HOVER EFFECTS */
+
+@media (hover: hover) and (pointer: fine) {
+    .project-card:hover,
+    .skill-card:hover,
+    .contact-card:hover {
+        transform: translateY(-6px);
+        border-color: #777;
+        box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
+    }
+}
+
+/* MOBILE TOUCH EFFECTS */
+
+@media (hover: none) and (pointer: coarse) {
+    .project-card:active,
+    .skill-card:active,
+    .contact-card:active {
+        transform: scale(0.97);
+        border-color: #777;
+        transition: 0.15s ease;
+    }
+
+    .contact-links a:active,
+    nav a:active {
+        opacity: 0.7;
+    }
+}
