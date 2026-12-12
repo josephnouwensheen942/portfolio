@@ -768,3 +768,44 @@ img {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+
+/* SCROLL REVEAL ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* CARD HOVER ANIMATIONS */
+
+.project-card,
+.skill-card,
+.contact-card {
+    transition: transform 0.35s ease, 
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.project-card:hover,
+.skill-card:hover,
+.contact-card:hover {
+    transform: translateY(-6px);
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
