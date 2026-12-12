@@ -372,3 +372,196 @@ section {
     }
 
 }
+
+
+
+/* PROJECTS SECTION */
+
+#projects {
+    background: #0b0b0b;
+    padding: 120px 8%;
+}
+
+.projects-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.projects-intro {
+    color: #888;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+
+/* PROJECT CARDS */
+
+.project-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #111;
+    border: 1px solid #252525;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 45px;
+    transition: 0.35s ease;
+}
+
+.project-card:hover {
+    border-color: #555;
+    transform: translateY(-5px);
+}
+
+
+/* PROJECT IMAGES */
+
+.project-image {
+    min-height: 350px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    transition: 0.4s ease;
+}
+
+.exoplanet-image {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.4)),
+        url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1000");
+}
+
+.yoga-image {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)),
+        url("https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1000");
+}
+
+.project-card:hover .project-image {
+    background-size: 110%;
+}
+
+
+/* IMAGE LABELS */
+
+.project-index {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.project-category {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+
+/* PROJECT INFORMATION */
+
+.project-info {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.project-type,
+.project-year {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #777;
+}
+
+.project-info h3 {
+    font-size: 27px;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+    color: white;
+}
+
+.project-info p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #999;
+    margin-bottom: 25px;
+}
+
+
+/* TECHNOLOGY TAGS */
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 30px;
+}
+
+.tech-stack span {
+    font-size: 11px;
+    color: #bbb;
+    padding: 7px 12px;
+    border: 1px solid #333;
+    border-radius: 20px;
+}
+
+
+/* PROJECT LINKS */
+
+.project-links {
+    display: flex;
+    gap: 25px;
+}
+
+.project-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.project-links a:hover {
+    color: #999;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    #projects {
+        padding: 80px 7%;
+    }
+
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        min-height: 230px;
+    }
+
+    .project-info {
+        padding: 28px;
+    }
+
+    .project-info h3 {
+        font-size: 23px;
+    }
+
+    .project-top {
+        flex-wrap: wrap;
+    }
+}
