@@ -1,0 +1,227 @@
+
+/* GENERAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #080808;
+    color: white;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 10;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+nav ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+
+/* HEADER / HERO SECTION */
+
+#header {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background: url("bgportfolio.png") no-repeat center center;
+    background-size: cover;
+
+    overflow: hidden;
+}
+
+
+/* DARK OVERLAY */
+
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    z-index: 1;
+}
+
+
+/* HERO CONTENT */
+
+.container {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+    padding: 20px;
+}
+
+.intro {
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #aaaaaa;
+    margin-bottom: 20px;
+}
+
+#header h1 {
+    font-size: clamp(38px, 6vw, 75px);
+    font-weight: 700;
+    letter-spacing: -3px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+#header h1 span {
+    color: #999999;
+}
+
+.subtitle {
+    font-size: 21px;
+    font-weight: 500;
+    color: #dddddd;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 15px;
+    color: #aaaaaa;
+    max-width: 550px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+
+/* BUTTON */
+
+#header .btn {
+    display: inline-block;
+
+    margin-top: 32px;
+    padding: 13px 28px;
+
+    border: 1px solid #888888;
+    border-radius: 30px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+#header .btn:hover {
+    background: white;
+    color: black;
+    border-color: white;
+}
+
+
+/* BOTTOM TEXT */
+
+.footer-text {
+    position: absolute;
+    bottom: 30px;
+    left: 7%;
+    right: 7%;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #888888;
+
+    z-index: 2;
+}
+
+
+/* OTHER SECTIONS */
+
+section {
+    min-height: 400px;
+    padding: 100px 7%;
+    background: #080808;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    nav ul {
+        gap: 13px;
+    }
+
+    nav ul li a {
+        font-size: 11px;
+    }
+
+    #header h1 {
+        font-size: 40px;
+        letter-spacing: -2px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .footer-text {
+        left: 5%;
+        right: 5%;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+}
